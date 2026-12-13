@@ -114,7 +114,12 @@ window.PORTFOLIO_DATA = {
     
   ],
 
-  education: [],
+  education: [
+
+    "RCCIPSC, Rangpur"
+
+    
+  ],
 
   focusAreas: [
     "Full-Stack TypeScript",
